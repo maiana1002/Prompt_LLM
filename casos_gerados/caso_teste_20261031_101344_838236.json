@@ -1,0 +1,48 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Persistência e identificação dos itens do carrinho em retorno posterior",
+  "estoria_usuario": "Como consumidor que está navegando pelo site durante meu intervalo de almoço, quero que meu carrinho mantenha os itens quando eu voltar à noite, para que eu não precise procurar tudo de novo.",
+  "pre_condicoes": "Consumidor navegando pelo site, com itens adicionados ao carrinho e com dados desses itens disponíveis para apresentação no carrinho.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar o acesso ao carrinho com os itens adicionados.",
+      "verificacao_usabilidade": "O acesso ao carrinho está visível ou facilmente acessível e sua finalidade de apresentar os itens selecionados é identificável sem apoio externo.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Encerrar a navegação no site e retornar em uma nova visita.",
+      "verificacao_usabilidade": "Após o retorno, a interface comunica o estado do carrinho de forma perceptível ao usuário.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 3,
+      "acao": "Localizar e acionar o acesso ao carrinho após retornar ao site.",
+      "verificacao_usabilidade": "O acesso ao carrinho permanece visível ou facilmente acessível sem exigir a memorização da localização usada anteriormente.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 4,
+      "acao": "Identificar os itens apresentados no carrinho retornado.",
+      "verificacao_usabilidade": "Os itens adicionados anteriormente são apresentados no carrinho com informações que permitem reconhecê-los.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": []
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que o acesso ao carrinho seja visível ou facilmente acessível e indique sua finalidade; a interface comunique o estado do carrinho após o retorno; o acesso ao carrinho permaneça acessível sem memorização da localização anterior; os itens anteriormente adicionados sejam apresentados com informações que permitam reconhecê-los."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta e consulta de materiais de disciplina",
+  "estoria_usuario": "como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.Como estudante, desejo localizar e acessar os materiais de uma disciplina, para consultar os conteúdos disponibilizados pelo professor.",
+  "pre_condicoes": "Usuário com conta cadastrada, credenciais de e-mail e senha válidas e matrícula em uma disciplina que possua materiais disponibilizados pelo professor.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e selecionar a opção destinada ao acesso à conta.",
+      "verificacao_usabilidade": "A opção de acesso à conta deve estar identificável por um rótulo ou indicação que permita ao usuário reconhecer sua finalidade sem depender de explicações externas.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Preencher os campos de e-mail e senha e acionar o controle para entrar na conta.",
+      "verificacao_usabilidade": "Os campos devem indicar de forma compreensível quais informações devem ser inseridas, e o controle de entrada deve comunicar o resultado da autenticação em tempo razoável, permitindo ao usuário compreender que sua conta foi acessada.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Correspondencia entre o sistema e o mundo real"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Localizar e acessar a disciplina cujos materiais o estudante deseja consultar.",
+      "verificacao_usabilidade": "A identificação da disciplina deve permitir ao estudante reconhecer qual opção corresponde à disciplina desejada e acessar seus conteúdos sem precisar memorizar códigos ou informações de outra etapa.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Localizar e acessar os materiais disponibilizados na disciplina.",
+      "verificacao_usabilidade": "A apresentação dos materiais deve permitir ao estudante identificar quais conteúdos foram disponibilizados pelo professor, distinguir as opções relevantes para consulta e compreender o conteúdo acessado.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Design estetico e minimalista"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O usuário identifica como acessar a conta, compreende o retorno da autenticação, reconhece a disciplina desejada e localiza os materiais disponibilizados pelo professor com informações e opções apresentadas de forma compreensível e relevante para a consulta."
+}

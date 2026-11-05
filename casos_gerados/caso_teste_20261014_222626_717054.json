@@ -1,0 +1,108 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta com e-mail e senha",
+  "estoria_usuario": "Como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "O usuário possui uma conta com e-mail e senha e está na interface de acesso à conta.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar a opção ou área disponibilizada para acessar a conta.",
+      "verificacao_usabilidade": "Verificar se a finalidade da área de acesso à conta é claramente identificável e se os elementos apresentados são pertinentes à tarefa de autenticação.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Design estetico e minimalista"
+      ],
+      "diretrizes_wcag": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Informar o e-mail no campo disponibilizado.",
+      "verificacao_usabilidade": "Verificar se o campo possui rótulo ou instrução clara que informe que deve ser inserido um endereço de e-mail e se sua finalidade pode ser compreendida sem orientação externa.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Informar a senha no campo disponibilizado.",
+      "verificacao_usabilidade": "Verificar se o campo de senha está claramente identificado, mantém consistência com a identificação do campo de e-mail e apresenta instruções compreensíveis quando necessárias.",
+      "heuristicas_nielsen": [
+        "Consistencia e padroes",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Navegar pelos campos e pelo controle de acesso utilizando somente o teclado.",
+      "verificacao_usabilidade": "Verificar se todos os elementos necessários ao acesso podem ser alcançados e acionados pelo teclado, com foco visual perceptível e ordem de navegação coerente com a sequência de preenchimento.",
+      "heuristicas_nielsen": [
+        "Flexibilidade e eficiencia de uso"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.1.2 - Sem Bloqueio do Teclado",
+        "2.4.3 - Ordem do Foco",
+        "2.4.7 - Foco Visivel"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Inclusividade"
+      ]
+    },
+    {
+      "ordem": 5,
+      "acao": "Acionar o controle disponibilizado para prosseguir com o acesso.",
+      "verificacao_usabilidade": "Verificar se o controle possui identificação clara, se o usuário recebe feedback perceptível e compreensível sobre o processamento ou resultado do acesso e se a apresentação seguinte permite reconhecer que suas informações pessoais estão disponíveis para consulta.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 6,
+      "acao": "Informar deliberadamente um e-mail ou senha inválidos e acionar o controle para prosseguir.",
+      "verificacao_usabilidade": "Verificar se a interface identifica o erro em texto compreensível, indica de forma clara a informação que precisa ser corrigida e apresenta orientação de recuperação quando aplicável.",
+      "heuristicas_nielsen": [
+        "Prevencao de erros",
+        "Ajuda para reconhecer, diagnosticar e recuperar erros"
+      ],
+      "diretrizes_wcag": [
+        "3.3.1 - Identificacao de Erro",
+        "3.3.3 - Sugestao de Erro"
+      ],
+      "criterios_iso25010": [
+        "Protecao contra erros do usuario",
+        "Assistencia ao usuario"
+      ]
+    }
+  ],
+  "resultado_esperado": "O fluxo de acesso permite ao usuário identificar os campos e o controle necessários, inserir e-mail e senha com orientações compreensíveis, navegar pela interface por teclado com foco visível, compreender o feedback do acesso e recuperar-se de erros de preenchimento para acessar suas informações pessoais."
+}

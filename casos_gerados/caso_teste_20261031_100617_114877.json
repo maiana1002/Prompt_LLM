@@ -1,0 +1,37 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Persistência e localização dos itens do carrinho após retorno ao site",
+  "estoria_usuario": "Como consumidor que está navegando pelo site durante meu intervalo de almoço, quero que meu carrinho mantenha os itens quando eu voltar à noite, para que eu não precise procurar tudo de novo.",
+  "pre_condicoes": "Consumidor navegando no site durante o intervalo de almoço, com itens disponíveis para inclusão no carrinho.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar a opção de adicionar um item disponível ao carrinho.",
+      "verificacao_usabilidade": "O controle para adicionar o item ao carrinho apresenta uma indicação que permite reconhecer sua finalidade sem apoio externo.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Retornar ao site à noite e localizar o acesso ao carrinho.",
+      "verificacao_usabilidade": "O acesso ao carrinho está visível ou facilmente acessível na interface, sem exigir a memorização de um caminho de navegação.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 3,
+      "acao": "Acionar o acesso ao carrinho e identificar os itens apresentados.",
+      "verificacao_usabilidade": "Os itens adicionados anteriormente são apresentados no carrinho com informações que permitem distingui-los e reconhecer sua seleção anterior.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que o controle de inclusão indique sua finalidade; o acesso ao carrinho esteja visível ou facilmente acessível sem memorização de caminho; os itens adicionados anteriormente sejam apresentados com informações que permitam distingui-los e reconhecer sua seleção anterior."
+}

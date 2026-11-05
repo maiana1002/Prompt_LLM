@@ -1,0 +1,59 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acompanhamento compreensível do andamento de pedido",
+  "estoria_usuario": "Como cliente, desejo acompanhar o andamento de um pedido, para saber em que etapa está a entrega e me planejar para recebê-lo.",
+  "pre_condicoes": "Existir um pedido do cliente com andamento de entrega disponível para acompanhamento.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar a opção disponível para acompanhar o andamento do pedido.",
+      "verificacao_usabilidade": "A opção é identificável por rótulo ou indicação que comunica claramente que permite consultar o andamento do pedido.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Selecionar o pedido para consultar seu andamento.",
+      "verificacao_usabilidade": "O pedido pode ser reconhecido e selecionado sem exigir que o cliente memorize informações não apresentadas na interface.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Consultar a etapa de entrega apresentada para o pedido selecionado.",
+      "verificacao_usabilidade": "A etapa atual é exibida com linguagem compreensível e fornece feedback claro sobre o andamento da entrega.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Correspondencia entre o sistema e o mundo real"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Interpretar a etapa apresentada para planejar o recebimento do pedido.",
+      "verificacao_usabilidade": "As informações exibidas permitem ao cliente compreender em que ponto está a entrega e tomar uma decisão de planejamento sem depender de ajuda externa.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Assistencia ao usuario"
+      ]
+    }
+  ],
+  "resultado_esperado": "O cliente localiza o acompanhamento, reconhece seu pedido, compreende a etapa atual da entrega por meio de feedback e linguagem claros e consegue se planejar para recebê-lo."
+}

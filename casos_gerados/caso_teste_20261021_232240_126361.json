@@ -1,0 +1,63 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Localizar e acessar materiais de uma disciplina",
+  "estoria_usuario": "Como estudante, desejo localizar e acessar os materiais de uma disciplina, para consultar os conteúdos disponibilizados pelo professor.",
+  "pre_condicoes": "Estudante com acesso ao ambiente acadêmico, com uma disciplina disponível para consulta e ao menos um material disponibilizado pelo professor nessa disciplina.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar, entre as disciplinas apresentadas no ambiente, e selecionar a disciplina cujos materiais serão consultados.",
+      "verificacao_usabilidade": "As identificações das disciplinas devem estar visíveis no momento da seleção e fornecer informações suficientes para o estudante distinguir a disciplina desejada sem depender de recordar informações de uma tela anterior.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 2,
+      "acao": "Acionar o recurso da disciplina selecionada destinado a exibir seus materiais.",
+      "verificacao_usabilidade": "A informação apresentada no recurso acionado deve permitir ao estudante reconhecer que sua finalidade é acessar conteúdos disponibilizados para a disciplina e que ele atende à necessidade de consultar esses conteúdos.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Examinar a identificação da disciplina no contexto em que os materiais são apresentados.",
+      "verificacao_usabilidade": "A denominação da disciplina apresentada junto aos materiais deve corresponder à denominação exibida na opção selecionada anteriormente, permitindo confirmar que os materiais pertencem à disciplina escolhida.",
+      "heuristicas_nielsen": [
+        "Consistencia e padroes"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 4,
+      "acao": "Examinar as informações disponíveis para os materiais apresentados e decidir qual material consultar.",
+      "verificacao_usabilidade": "Cada material disponível deve apresentar identificação e informações que permitam ao estudante compreender qual conteúdo ele representa antes de acioná-lo.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 5,
+      "acao": "Acionar o material escolhido para abri-lo.",
+      "verificacao_usabilidade": "Após o acionamento, a interface deve comunicar o estado de abertura do material: indicar o andamento quando houver espera ou apresentar diretamente uma indicação visível de que o material selecionado foi aberto.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 6,
+      "acao": "Consultar o conteúdo apresentado no material aberto.",
+      "verificacao_usabilidade": "A tela de consulta deve priorizar a identificação do material e seu conteúdo, sem elementos irrelevantes que concorram com as informações necessárias para a leitura ou visualização.",
+      "heuristicas_nielsen": [
+        "Design estetico e minimalista"
+      ],
+      "criterios_iso25010": []
+    }
+  ],
+  "resultado_esperado": "O estudante consegue identificar a disciplina e os materiais disponíveis a partir das informações apresentadas, reconhecer o recurso apropriado para consultar os conteúdos, receber uma comunicação compreensível sobre a abertura do material e visualizar seu conteúdo com prioridade às informações necessárias para a consulta."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta para consulta de informações pessoais",
+  "estoria_usuario": "como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "Usuário com conta cadastrada, credenciais válidas de e-mail e senha e informações pessoais disponíveis para consulta. Sistema acessível em estado não autenticado.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Selecionar o recurso disponibilizado para acessar a conta.",
+      "verificacao_usabilidade": "A identificação do recurso deve permitir que o usuário reconheça que ele é destinado ao acesso à própria conta e que esse acesso atende ao objetivo de consultar informações pessoais.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Preencher os dados de e-mail e senha nos campos destinados à autenticação.",
+      "verificacao_usabilidade": "Os campos de autenticação e eventuais orientações no ponto de preenchimento devem informar o significado dos dados solicitados e como inseri-los, permitindo distinguir e-mail de senha.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Acionar o comando para entrar na conta.",
+      "verificacao_usabilidade": "Após o acionamento, a interface deve comunicar o estado da autenticação no momento necessário: indicar processamento quando houver espera ou apresentar diretamente que o acesso foi concluído e que a conta está disponível.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 4,
+      "acao": "Consultar as informações pessoais disponibilizadas após o acesso à conta.",
+      "verificacao_usabilidade": "As informações pessoais apresentadas devem estar identificadas de modo que o usuário compreenda o significado dos dados consultados, com prioridade para o conteúdo necessário à consulta e sem informações dispensáveis que dificultem sua identificação.",
+      "heuristicas_nielsen": [
+        "Design estetico e minimalista"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O usuário consegue identificar o acesso à conta como meio para consultar suas informações pessoais, compreender os dados solicitados para autenticação, receber comunicação compreensível sobre o resultado do acesso e identificar as informações pessoais apresentadas sem interferência de conteúdo dispensável."
+}

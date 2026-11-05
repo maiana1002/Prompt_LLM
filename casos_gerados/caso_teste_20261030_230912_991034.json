@@ -1,0 +1,52 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Alteração de permissões de usuário para prevenção de acesso indevido",
+  "estoria_usuario": "como usuario admin, quero poder alterar as permissões dos usuarios, para não permitir acesso indevido",
+  "pre_condicoes": "Usuário com perfil admin e pelo menos um usuário com permissões que possam ser alteradas disponíveis para consulta.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar a funcionalidade destinada à alteração de permissões dos usuários.",
+      "verificacao_usabilidade": "A finalidade da funcionalidade deve ser identificável como alteração das permissões de usuários, permitindo ao admin reconhecê-la como o recurso aplicável para restringir acessos indevidos.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Selecionar o usuário cujas permissões serão alteradas.",
+      "verificacao_usabilidade": "As informações disponíveis para identificar o usuário devem permanecer visíveis ou acessíveis durante a seleção, sem exigir que o admin memorize dados de uma interação anterior.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 3,
+      "acao": "Alterar as permissões do usuário selecionado e confirmar a alteração.",
+      "verificacao_usabilidade": "Os controles de permissão devem permitir ao admin distinguir as permissões concedidas das removidas e confirmar a alteração de forma controlável, com mecanismo que reduza a confirmação involuntária de uma modificação capaz de restringir ou conceder acesso.",
+      "heuristicas_nielsen": [
+        "Controle e liberdade do usuario",
+        "Prevencao de erros"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Protecao contra erros do usuario"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Consultar as permissões apresentadas para o usuário após a confirmação da alteração.",
+      "verificacao_usabilidade": "A apresentação das permissões deve permitir localizar e compreender quais acessos permanecem concedidos e quais foram removidos, comunicando o resultado da alteração de modo que o admin possa verificar que o acesso indevido foi restringido.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "A interface permite ao usuário admin identificar a funcionalidade de alteração de permissões, selecionar o usuário, controlar e confirmar a modificação com prevenção de alterações involuntárias e compreender, na apresentação posterior, quais acessos foram removidos para restringir acesso indevido."
+}

@@ -1,0 +1,652 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gerador de Casos de Teste de Usabilidade</title>
+
+    <style>
+        :root {
+            --primary: #3157d5;
+            --primary-hover: #2445b4;
+            --background: #f5f7fb;
+            --surface: #ffffff;
+            --text: #202b40;
+            --muted: #64748b;
+            --border: #dfe5ef;
+            --success: #167347;
+            --error: #b42318;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: min(900px, 92%);
+            margin: 48px auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .header h1 {
+            margin-bottom: 8px;
+            font-size: 28px;
+        }
+
+        .header p {
+            color: var(--muted);
+            margin: 0;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 140px;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font: inherit;
+            resize: vertical;
+            outline: none;
+        }
+
+        textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px #3157d51c;
+        }
+
+        .hint {
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 8px;
+        }
+
+        button {
+            margin-top: 18px;
+            padding: 13px 22px;
+            border: none;
+            border-radius: 8px;
+            background: var(--primary);
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: var(--primary-hover);
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .status {
+            padding: 14px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .status.loading {
+            background: #eaf0ff;
+            color: #2445b4;
+        }
+
+        .status.success {
+            background: #e9f8ef;
+            color: var(--success);
+        }
+
+        .status.error {
+            background: #fff0ee;
+            color: var(--error);
+        }
+
+        .section {
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+
+        .section h3 {
+            font-size: 16px;
+            margin: 0 0 10px;
+        }
+
+        .section p {
+            margin: 0;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        .case-id {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .case-title {
+            margin: 6px 0 0;
+            font-size: 22px;
+        }
+
+        .step {
+            background: #f8faff;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 18px;
+            margin-top: 14px;
+        }
+
+        .step h4 {
+            margin: 0 0 12px;
+        }
+
+        .step p {
+            margin: 8px 0;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 5px 10px;
+            background: #eaf0ff;
+            color: #2949aa;
+            border-radius: 6px;
+            font-size: 12px;
+        }
+
+        .empty {
+            color: var(--muted);
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
+            margin: 24px 0;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin-top: 24px;
+            }
+
+            .card {
+                padding: 18px;
+            }
+
+            .header h1 {
+                font-size: 23px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>Gerador de Casos de Teste de Usabilidade</h1>
+            <p>
+                Geração automatizada de casos de teste
+                a partir de estórias de usuário.
+            </p>
+        </header>
+
+        <!-- FORMULÁRIO -->
+        <section class="card">
+
+            <form id="formulario">
+
+                <label for="estoria">
+                    Estória de usuário
+                </label>
+
+                <textarea
+                    id="estoria"
+                    placeholder="Como [perfil], quero [funcionalidade], para [benefício]."
+                    required
+                ></textarea>
+
+                <p class="hint">
+                    Descreva a necessidade do usuário
+                    utilizando o formato de estória.
+                </p>
+
+                <button type="submit" id="botaoGerar">
+                    Gerar caso de teste
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- STATUS -->
+        <div
+            id="status"
+            class="status hidden"
+            role="status"
+            aria-live="polite"
+        ></div>
+
+        <!-- RESULTADO -->
+        <section
+            id="resultado"
+            class="card hidden"
+            aria-live="polite"
+        >
+
+            <span class="case-id" id="casoId"></span>
+
+            <h2 class="case-title" id="casoTitulo"></h2>
+
+            <div class="section">
+                <h3>Estória de usuário</h3>
+                <p id="casoEstoria"></p>
+            </div>
+
+            <div class="section">
+                <h3>Pré-condições</h3>
+                <p id="casoPreCondicoes"></p>
+            </div>
+
+            <div class="section">
+                <h3>Passos do teste</h3>
+                <div id="listaPassos"></div>
+            </div>
+
+            <div class="section">
+                <h3>Resultado esperado</h3>
+                <p id="casoResultadoEsperado"></p>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            Sistema de geração de casos de teste de usabilidade
+        </footer>
+
+    </main>
+
+    <script>
+
+        const formulario = document.getElementById(
+            "formulario"
+        );
+
+        const campoEstoria = document.getElementById(
+            "estoria"
+        );
+
+        const botaoGerar = document.getElementById(
+            "botaoGerar"
+        );
+
+        const statusElemento = document.getElementById(
+            "status"
+        );
+
+        const resultadoElemento = document.getElementById(
+            "resultado"
+        );
+
+
+        function mostrarStatus(mensagem, tipo) {
+
+            statusElemento.textContent = mensagem;
+
+            statusElemento.className =
+                "status " + tipo;
+        }
+
+
+        function esconderStatus() {
+
+            statusElemento.className =
+                "status hidden";
+
+            statusElemento.textContent = "";
+        }
+
+
+        function criarTexto(elemento, texto) {
+
+            elemento.textContent = texto ?? "";
+        }
+
+
+        function criarTags(valores, container) {
+
+            const lista = Array.isArray(valores)
+                ? valores
+                : [];
+
+            if (lista.length === 0) {
+
+                const vazio = document.createElement("p");
+
+                vazio.className = "empty";
+
+                vazio.textContent =
+                    "Nenhum critério associado.";
+
+                container.appendChild(vazio);
+
+                return;
+            }
+
+            const tags = document.createElement("div");
+
+            tags.className = "tags";
+
+            lista.forEach(valor => {
+
+                const tag = document.createElement("span");
+
+                tag.className = "tag";
+
+                tag.textContent = valor;
+
+                tags.appendChild(tag);
+
+            });
+
+            container.appendChild(tags);
+        }
+
+
+        function criarSecaoPasso(titulo, texto, container) {
+
+            const paragrafo = document.createElement("p");
+
+            const destaque = document.createElement("strong");
+
+            destaque.textContent = titulo + ": ";
+
+            paragrafo.appendChild(destaque);
+
+            paragrafo.appendChild(
+                document.createTextNode(texto ?? "")
+            );
+
+            container.appendChild(paragrafo);
+        }
+
+
+        function mostrarCaso(caso) {
+
+            criarTexto(
+                document.getElementById("casoId"),
+                caso.id
+            );
+
+            criarTexto(
+                document.getElementById("casoTitulo"),
+                caso.titulo
+            );
+
+            criarTexto(
+                document.getElementById("casoEstoria"),
+                caso.estoria_usuario
+            );
+
+            criarTexto(
+                document.getElementById("casoPreCondicoes"),
+                caso.pre_condicoes
+            );
+
+            criarTexto(
+                document.getElementById(
+                    "casoResultadoEsperado"
+                ),
+                caso.resultado_esperado
+            );
+
+
+            const listaPassos = document.getElementById(
+                "listaPassos"
+            );
+
+            listaPassos.replaceChildren();
+
+            const passos = Array.isArray(caso.passos)
+                ? caso.passos
+                : [];
+
+
+            passos.forEach(passo => {
+
+                const divPasso = document.createElement("div");
+
+                divPasso.className = "step";
+
+
+                const titulo = document.createElement("h4");
+
+                titulo.textContent =
+                    "Passo " + passo.ordem;
+
+                divPasso.appendChild(titulo);
+
+
+                criarSecaoPasso(
+                    "Ação",
+                    passo.acao,
+                    divPasso
+                );
+
+
+                criarSecaoPasso(
+                    "Verificação de usabilidade",
+                    passo.verificacao_usabilidade,
+                    divPasso
+                );
+
+
+                const tituloNielsen =
+                    document.createElement("p");
+
+                const negritoNielsen =
+                    document.createElement("strong");
+
+                negritoNielsen.textContent =
+                    "Heurísticas de Nielsen:";
+
+                tituloNielsen.appendChild(negritoNielsen);
+
+                divPasso.appendChild(tituloNielsen);
+
+
+                criarTags(
+                    passo.heuristicas_nielsen,
+                    divPasso
+                );
+
+
+                const tituloISO =
+                    document.createElement("p");
+
+                const negritoISO =
+                    document.createElement("strong");
+
+                negritoISO.textContent =
+                    "Critérios ISO/IEC 25010:";
+
+                tituloISO.appendChild(negritoISO);
+
+                divPasso.appendChild(tituloISO);
+
+
+                criarTags(
+                    passo.criterios_iso25010,
+                    divPasso
+                );
+
+
+                listaPassos.appendChild(divPasso);
+
+            });
+
+
+            resultadoElemento.classList.remove("hidden");
+        }
+
+
+        formulario.addEventListener(
+            "submit",
+            async function(evento) {
+
+                evento.preventDefault();
+
+                const estoria = campoEstoria.value.trim();
+
+                if (!estoria) {
+                    mostrarStatus(
+                        "Digite uma estória de usuário.",
+                        "error"
+                    );
+                    return;
+                }
+
+                botaoGerar.disabled = true;
+
+                botaoGerar.textContent =
+                    "Gerando caso de teste...";
+
+                resultadoElemento.classList.add("hidden");
+
+                mostrarStatus(
+                    "Aguarde. O caso de teste está sendo gerado.",
+                    "loading"
+                );
+
+
+                try {
+
+                    const resposta = await fetch(
+                        "/gerar-teste",
+                        {
+                            method: "POST",
+                            headers: {
+                                "Content-Type": "application/json"
+                            },
+                            body: JSON.stringify({
+                                estoria_usuario: estoria
+                            })
+                        }
+                    );
+
+
+                    const dados = await resposta.json();
+
+
+                    if (!resposta.ok) {
+
+                        throw new Error(
+                            dados.detail
+                                ? JSON.stringify(dados.detail)
+                                : "Erro na comunicação com o servidor."
+                        );
+                    }
+
+
+                    if (dados.valido === true) {
+
+                        mostrarCaso(dados.caso_teste);
+
+                        mostrarStatus(
+                            "Caso de teste gerado e validado com sucesso.",
+                            "success"
+                        );
+
+                    } else {
+
+                        const mensagem = dados.mensagem
+                            || dados.motivo
+                            || "Não foi possível gerar um caso válido.";
+
+                        const erros = Array.isArray(dados.erros)
+                            ? dados.erros
+                            : [];
+
+                        const detalhes = erros.length
+                            ? "\n" + erros.join("\n")
+                            : "";
+
+                        mostrarStatus(
+                            mensagem + detalhes,
+                            "error"
+                        );
+                    }
+
+
+                } catch (erro) {
+
+                    mostrarStatus(
+                        "Erro ao gerar caso de teste: "
+                        + erro.message,
+                        "error"
+                    );
+
+                } finally {
+
+                    botaoGerar.disabled = false;
+
+                    botaoGerar.textContent =
+                        "Gerar caso de teste";
+                }
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Compreensão do progresso dos colegas para elaboração de relatórios",
+  "estoria_usuario": "Como gerente, quero conseguir entender o progresso dos colegas, para que eu possa ter relatórios melhores dos acertos e erros ocorridos.",
+  "pre_condicoes": "Usuário com perfil de gerente e acesso às informações de progresso dos colegas; existência de dados de progresso que apresentem acertos e erros ocorridos.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar a funcionalidade destinada a apresentar o progresso dos colegas.",
+      "verificacao_usabilidade": "A funcionalidade destinada ao progresso dos colegas apresenta indicação de sua finalidade para apoiar a elaboração de relatórios sobre acertos e erros.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Identificar nas informações de progresso de um colega os acertos e os erros ocorridos.",
+      "verificacao_usabilidade": "As informações de progresso apresentam acertos e erros em elementos distinguíveis, com termos que representam esses resultados de forma familiar ao gerente.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 3,
+      "acao": "Localizar nas informações apresentadas os dados necessários para relatar os acertos e erros ocorridos dos colegas.",
+      "verificacao_usabilidade": "Os dados de progresso, acertos e erros necessários ao relatório permanecem visíveis ou acessíveis na própria apresentação, sem exigir a memorização de informações entre interações.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": []
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que a funcionalidade destinada ao progresso dos colegas apresenta indicação de sua finalidade para apoiar a elaboração de relatórios sobre acertos e erros; as informações de progresso apresentam acertos e erros em elementos distinguíveis, com termos que representam esses resultados de forma familiar ao gerente; os dados de progresso, acertos e erros necessários ao relatório permanecem visíveis ou acessíveis na própria apresentação, sem exigir a memorização de informações entre interações."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso ao sistema de pagamento para geração de QR code",
+  "estoria_usuario": "Como usuário, quero acessar o sistema de pagamento, para gera um QR code.",
+  "pre_condicoes": "O usuário dispõe de acesso à interface que apresenta a opção de entrada no sistema de pagamento.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Selecionar a opção de acesso ao sistema de pagamento.",
+      "verificacao_usabilidade": "A opção de acesso ao sistema de pagamento é apresentada com rótulo textual ou ícone relacionado à finalidade de pagamento, sem exigir memorização de instruções externas para localizá-la.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Solicitar a geração do QR code no sistema de pagamento.",
+      "verificacao_usabilidade": "Após a solicitação, o QR code gerado é exibido na interface como resultado associado à operação solicitada.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que o acesso ao sistema de pagamento e a apresentação do QR code possam ser acompanhados na interface; a entrada para pagamento seja distinguida por texto ou símbolo relacionado à sua finalidade; o QR code produzido seja mostrado como retorno da solicitação realizada."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso ao site para compra de capa de chuva",
+  "estoria_usuario": "Como usuario, quero poder entrar no site do mercado livre, para comprar capa de chuva.",
+  "pre_condicoes": "O usuário possui acesso ao endereço do site do Mercado Livre.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar o site do Mercado Livre.",
+      "verificacao_usabilidade": "A interface apresenta informações que permitem identificar o site como um ambiente de compra de produtos.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao"
+      ]
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que a interface apresenta informações que permitem identificar o site como um ambiente de compra de produtos."
+}

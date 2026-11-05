@@ -1,0 +1,16 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Visualização das atividades da equipe no painel",
+  "estoria_usuario": "Como gerente, quero um painel que mostre tudo o que a equipe está fazendo, para que eu tenha visibilidade.",
+  "pre_condicoes": "Existem atividades em andamento associadas à equipe.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar o painel de atividades da equipe.",
+      "verificacao_usabilidade": "O painel apresenta as atividades em andamento de modo que seja possível distinguir as atividades realizadas pela equipe.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": []
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que o painel apresenta as atividades em andamento de modo que seja possível distinguir as atividades realizadas pela equipe."
+}

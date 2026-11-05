@@ -1,0 +1,87 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta com e-mail e senha",
+  "estoria_usuario": "Como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "Usuário possui uma conta com e-mail e senha e tem acesso à interface de autenticação.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar a opção ou a área disponibilizada para acessar a conta.",
+      "verificacao_usabilidade": "Verificar se a interface identifica claramente a finalidade de acesso à conta e permite reconhecer onde iniciar a autenticação.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Informar o e-mail no campo correspondente.",
+      "verificacao_usabilidade": "Verificar se o campo possui rótulo ou instrução clara que indique que o usuário deve informar seu e-mail.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Informar a senha no campo correspondente.",
+      "verificacao_usabilidade": "Verificar se o campo de senha é claramente identificado, distingue-se do campo de e-mail e fornece orientação compreensível sobre a informação solicitada.",
+      "heuristicas_nielsen": [
+        "Consistencia e padroes",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Navegar pelos campos e pelo controle de acesso utilizando o teclado.",
+      "verificacao_usabilidade": "Verificar se a ordem do foco segue uma sequência compreensível entre os campos e o controle de acesso, se o foco permanece visualmente identificável e se o controle pode ser acionado por teclado.",
+      "heuristicas_nielsen": [
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.1.2 - Sem Bloqueio do Teclado",
+        "2.4.3 - Ordem do Foco",
+        "2.4.7 - Foco Visivel"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Inclusividade"
+      ]
+    },
+    {
+      "ordem": 5,
+      "acao": "Acionar o controle disponibilizado para acessar a conta.",
+      "verificacao_usabilidade": "Verificar se o controle apresenta identificação clara de sua finalidade e se a interface fornece feedback perceptível e compreensível sobre o processamento e a conclusão do acesso, permitindo ao usuário reconhecer que pode consultar suas informações pessoais.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O fluxo de acesso apresenta campos e controles claramente identificados, instruções compreensíveis, navegação por teclado com foco visível e sequência lógica, além de feedback perceptível sobre o acesso, permitindo ao usuário reconhecer que alcançou sua conta para consultar informações pessoais."
+}

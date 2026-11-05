@@ -1,0 +1,31 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Compreensão do progresso dos colegas para elaboração de relatórios",
+  "estoria_usuario": "Como gerente, quero conseguir entender o progresso dos colegas, para que eu possa ter relatórios melhores dos acertos e erros ocorridos.",
+  "pre_condicoes": "Usuário com perfil de gerente e com informações de progresso dos colegas disponíveis para apresentação na funcionalidade.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar a funcionalidade destinada a apresentar o progresso dos colegas.",
+      "verificacao_usabilidade": "A identificação da funcionalidade indica que ela permite acessar informações sobre o progresso dos colegas.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Identificar nas informações apresentadas os acertos e os erros ocorridos pelos colegas.",
+      "verificacao_usabilidade": "As informações de progresso apresentam acertos e erros de modo distinguível, permitindo ao gerente localizar e compreender os dados necessários para elaborar relatórios.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Design estetico e minimalista"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "A funcionalidade é identificável como fonte de progresso dos colegas e apresenta acertos e erros de forma distinguível, permitindo ao gerente localizar e compreender os dados necessários para relatórios."
+}

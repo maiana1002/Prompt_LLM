@@ -1,0 +1,43 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Anexar currículo durante candidatura a vaga",
+  "estoria_usuario": "Como candidato, desejo anexar meu currículo durante uma candidatura a uma vaga, para fornecer minhas informações profissionais à empresa.",
+  "pre_condicoes": "Usuário no perfil de candidato, em uma candidatura a uma vaga e com um arquivo de currículo disponível para seleção.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar o recurso destinado a anexar o currículo na candidatura.",
+      "verificacao_usabilidade": "O recurso de anexar currículo deve estar visível ou facilmente acessível no contexto da candidatura, com rótulo ou indicação que permita ao candidato reconhecer sua finalidade sem depender de informações externas.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Selecionar o arquivo de currículo disponível para anexação.",
+      "verificacao_usabilidade": "O mecanismo de seleção deve apresentar orientações ou restrições necessárias sobre o arquivo antes da conclusão da escolha, reduzindo o risco de o candidato selecionar um currículo incompatível.",
+      "heuristicas_nielsen": [
+        "Prevencao de erros"
+      ],
+      "criterios_iso25010": [
+        "Protecao contra erros do usuario"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Confirmar a anexação do currículo à candidatura.",
+      "verificacao_usabilidade": "Após a confirmação, a interface deve informar que o currículo está vinculado à candidatura e apresentar uma indicação identificável do arquivo anexado, permitindo ao candidato compreender que suas informações profissionais serão fornecidas à empresa.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O candidato identifica o recurso de anexação, compreende as orientações para selecionar o currículo e recebe uma confirmação compreensível, com indicação do arquivo vinculado à candidatura, de que suas informações profissionais serão disponibilizadas à empresa."
+}

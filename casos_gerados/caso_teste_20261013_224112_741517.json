@@ -1,0 +1,107 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta com e-mail e senha para consulta de informações pessoais",
+  "estoria_usuario": "Como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "O usuário possui uma conta com e-mail e senha e tem acesso à interface de autenticação.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar a interface disponibilizada para informar as credenciais da conta.",
+      "verificacao_usabilidade": "Verificar se os campos para e-mail e senha, bem como o controle para prosseguir, são apresentados de forma identificável, com rótulos claros e organização visual que permita reconhecer a finalidade da interface.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao",
+        "Design estetico e minimalista"
+      ],
+      "diretrizes_wcag": [
+        "1.3.1 - Informacoes e Relacoes",
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes",
+        "4.1.2 - Nome, Funcao, Valor"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de reconhecimento da adequacao",
+        "Estetica da interface",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Informar o e-mail no campo correspondente.",
+      "verificacao_usabilidade": "Verificar se o campo mantém identificação visível, oferece instrução compreensível sobre a informação esperada e pode ser alcançado e operado por teclado com foco perceptível.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.4.3 - Ordem do Foco",
+        "2.4.7 - Foco Visivel",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Informar a senha no campo correspondente.",
+      "verificacao_usabilidade": "Verificar se o campo de senha possui rótulo claro, está associado à informação solicitada e mantém uma sequência de foco lógica em relação aos demais elementos da autenticação.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "1.3.1 - Informacoes e Relacoes",
+        "2.4.3 - Ordem do Foco",
+        "2.4.6 - Cabecalhos e Rotulos",
+        "4.1.2 - Nome, Funcao, Valor"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Operabilidade",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Acionar o controle disponibilizado para acessar a conta.",
+      "verificacao_usabilidade": "Verificar se o controle comunica claramente sua finalidade, pode ser identificado e acionado por teclado e fornece retorno perceptível e compreensível sobre o andamento ou a conclusão da solicitação.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.4.7 - Foco Visivel",
+        "4.1.2 - Nome, Funcao, Valor",
+        "4.1.3 - Mensagens de Status"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 5,
+      "acao": "Observar a interface apresentada após o acesso à conta.",
+      "verificacao_usabilidade": "Verificar se a interface apresenta uma indicação clara e compreensível de que o usuário está em sua conta e permite reconhecer as informações pessoais disponíveis sem exigir memorização de etapas ou rótulos anteriores.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorizacao",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "1.3.1 - Informacoes e Relacoes",
+        "2.4.6 - Cabecalhos e Rotulos"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de reconhecimento da adequacao",
+        "Capacidade de aprendizagem",
+        "Acessibilidade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O usuário consegue identificar e preencher os campos de e-mail e senha, acionar o controle de acesso e reconhecer que chegou à área da conta por meio de rótulos claros, foco perceptível, navegação por teclado, retorno compreensível da ação e apresentação organizada das informações pessoais disponíveis."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso ao sistema de pagamento para geração de QR code",
+  "estoria_usuario": "Como usuário, quero acessar o sistema de pagamento, para gera um QR code.",
+  "pre_condicoes": "O sistema de pagamento está disponível ao usuário.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar o sistema de pagamento.",
+      "verificacao_usabilidade": "A interface disponibiliza uma opção cuja finalidade permite identificar o acesso à geração de QR code.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que a interface disponibiliza uma opção cuja finalidade permite identificar o acesso à geração de QR code."
+}

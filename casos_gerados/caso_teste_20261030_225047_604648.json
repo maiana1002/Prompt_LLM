@@ -1,0 +1,56 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Alteração de permissões de usuário para prevenção de acesso indevido",
+  "estoria_usuario": "como usuario admin, quero poder alterar as permissões dos usuarios, para não permitir acesso indevido.",
+  "pre_condicoes": "Usuário com perfil de administrador em sessão ativa e existência de pelo menos um usuário cujas permissões possam ser alteradas.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar a funcionalidade destinada à alteração de permissões de usuários.",
+      "verificacao_usabilidade": "A interface apresenta informações e opções que permitem ao administrador reconhecer que a funcionalidade serve para consultar e alterar permissões de usuários, sem depender de instruções externas.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Localizar o usuário que terá as permissões alteradas e selecioná-lo para edição.",
+      "verificacao_usabilidade": "As informações disponíveis permitem identificar o usuário selecionado e distinguir suas permissões das permissões de outros usuários antes da alteração.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Alterar as permissões do usuário selecionado para remover o acesso que não deve ser permitido.",
+      "verificacao_usabilidade": "As opções de permissão apresentam rótulos compreensíveis e indicam de forma perceptível quais acessos serão mantidos ou removidos durante a edição.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Confirmar a alteração das permissões.",
+      "verificacao_usabilidade": "Após a confirmação, o sistema comunica o resultado da alteração e apresenta as permissões atualizadas de modo que o administrador consiga localizar e compreender que o acesso indevido foi removido.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "A funcionalidade permite ao administrador identificar o usuário e suas permissões, compreender os efeitos da alteração e localizar a apresentação das permissões atualizadas, com feedback sobre a remoção do acesso indevido."
+}

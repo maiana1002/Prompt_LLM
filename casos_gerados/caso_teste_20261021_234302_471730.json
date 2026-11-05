@@ -1,0 +1,49 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Localizar e utilizar orientações para executar funcionalidade desconhecida",
+  "estoria_usuario": "Como usuário, desejo encontrar orientações sobre como utilizar uma funcionalidade, para conseguir realizar uma tarefa que ainda não conheço.",
+  "pre_condicoes": "Usuário com acesso à funcionalidade cuja utilização ainda não conhece e às orientações de uso disponibilizadas pelo sistema.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar o recurso de orientações relacionado à funcionalidade que deseja utilizar.",
+      "verificacao_usabilidade": "O recurso de orientações deve estar identificável por um rótulo, ícone ou indicação cuja finalidade de obter ajuda para utilizar a funcionalidade seja compreensível sem apoio externo.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Ajuda e documentacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Consultar as orientações apresentadas para a funcionalidade.",
+      "verificacao_usabilidade": "As orientações devem apresentar uma sequência de ações compreensível e suficiente para que o usuário entenda como realizar a tarefa desconhecida, usando linguagem compatível com seu contexto e sem informações irrelevantes que dificultem a identificação do procedimento.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Design estetico e minimalista",
+        "Ajuda e documentacao"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Assistencia ao usuario"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Executar a tarefa na funcionalidade conforme as orientações consultadas.",
+      "verificacao_usabilidade": "Os elementos necessários para executar a tarefa devem ser reconhecíveis a partir das orientações e da interface, e o sistema deve comunicar de forma compreensível o resultado da ação realizada.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Operabilidade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O usuário localiza orientações identificáveis, compreende o procedimento para utilizar a funcionalidade e realiza a tarefa desconhecida, com elementos reconhecíveis e comunicação compreensível do resultado de sua ação."
+}

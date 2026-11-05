@@ -1,0 +1,62 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Salvar informações de pagamento para agilizar compras futuras",
+  "estoria_usuario": "Como cliente recorrente, quero salvar minhas informações de pagamento, para que o processo de compra seja mais rápido",
+  "pre_condicoes": "O cliente recorrente está em um fluxo de compra que apresenta a opção de informar e salvar informações de pagamento.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar a opção disponibilizada para salvar as informações de pagamento durante o fluxo de compra.",
+      "verificacao_usabilidade": "Verificar se a opção é apresentada com rótulo claro, finalidade compreensível e posicionamento associado às informações de pagamento.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de reconhecimento da adequacao",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Selecionar a opção para salvar as informações de pagamento e acionar o controle disponibilizado para prosseguir com a compra.",
+      "verificacao_usabilidade": "Verificar se a seleção é perceptível, se o usuário recebe confirmação compreensível de que suas informações serão salvas e se a interface permite desfazer a escolha antes de prosseguir.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Controle e liberdade do usuario",
+        "Prevencao de erros"
+      ],
+      "diretrizes_wcag": [
+        "4.1.3 - Mensagens de Status"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Protecao contra erros do usuario"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Em uma compra posterior, acessar a etapa de pagamento e selecionar as informações de pagamento previamente salvas.",
+      "verificacao_usabilidade": "Verificar se as informações salvas são identificáveis sem exigir que o usuário se recorde de dados já fornecidos e se sua seleção reduz as ações necessárias para concluir essa etapa.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Flexibilidade e eficiencia de uso",
+        "Design estetico e minimalista"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Operabilidade",
+        "Estetica da interface"
+      ]
+    }
+  ],
+  "resultado_esperado": "O cliente consegue identificar e selecionar claramente a opção de salvar informações de pagamento, recebe retorno compreensível sobre sua escolha e, em uma compra posterior, reconhece e utiliza as informações salvas com menos interações, tornando o processo de compra mais rápido."
+}

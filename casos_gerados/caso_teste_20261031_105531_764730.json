@@ -1,0 +1,21 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Identificação e uso da paginação nas respostas do endpoint /events",
+  "estoria_usuario": "Como desenvolvedor de integração, quero respostas paginadas no endpoint /events, para que minha sincronização noturna não atinja o tempo limite em contas grandes.",
+  "pre_condicoes": "O endpoint /events possui eventos suficientes para que sua resposta seja apresentada em mais de uma página.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Solicitar eventos no endpoint /events utilizando a paginação disponível.",
+      "verificacao_usabilidade": "A resposta apresenta os eventos da página solicitada e informações que permitem identificar como obter a próxima página sem exigir a memorização de dados da resposta anterior.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorização"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que a resposta apresenta os eventos da página solicitada e informações para identificar como obter a próxima página sem exigir a memorização de dados da resposta anterior."
+}

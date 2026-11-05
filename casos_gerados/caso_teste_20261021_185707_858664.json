@@ -1,0 +1,76 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta para consulta de informações pessoais",
+  "estoria_usuario": "Como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "A interface de acesso à conta deve estar disponível ao usuário.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar a interface destinada ao acesso à conta.",
+      "verificacao_usabilidade": "Verificar se a finalidade de acessar a conta é apresentada de forma clara, com linguagem familiar e sem elementos irrelevantes que dificultem a identificação da ação necessária.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao",
+        "Design estetico e minimalista"
+      ],
+      "diretrizes_wcag": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Informar o e-mail e a senha nos campos apresentados.",
+      "verificacao_usabilidade": "Verificar se os campos possuem rótulos ou instruções claras que permitam identificar qual informação deve ser fornecida em cada um, sem exigir conhecimento externo sobre o preenchimento.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao",
+        "Prevencao de erros"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Protecao contra erros do usuario",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Acionar o controle para prosseguir com o acesso.",
+      "verificacao_usabilidade": "Verificar se o controle para confirmar o acesso é claramente identificável, pode ser alcançado e acionado por teclado com foco visual e em ordem coerente, e se a interface fornece feedback perceptível enquanto processa a solicitação.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Consistencia e padroes",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.4.3 - Ordem do Foco",
+        "2.4.7 - Foco Visivel"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Inclusividade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Observar a interface apresentada após a conclusão do acesso.",
+      "verificacao_usabilidade": "Verificar se a mudança de estado comunica de forma clara que o acesso foi concluído e se as informações pessoais ficam identificáveis e disponíveis para consulta, confirmando que o objetivo do usuário foi alcançado.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Correspondencia entre o sistema e o mundo real"
+      ],
+      "diretrizes_wcag": [],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O usuário consegue compreender como acessar a conta, identificar e preencher os dados solicitados, confirmar a ação com controle e feedback claros e reconhecer, após o acesso, que suas informações pessoais estão disponíveis para consulta."
+}

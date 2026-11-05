@@ -1,0 +1,64 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Excluir conta de novo usuario para limpeza da base de dados",
+  "estoria_usuario": "como usuario adimin, quero poder excluir a conta de novos usuarios, para limpar a base de dados.",
+  "pre_condicoes": "O usuario adimin esta autenticado no sistema e existe uma conta de novo usuario disponivel para exclusao.",
+  "passos": [
+    {
+      "ordem": 1,
+      "descricao": "Acessar a area que apresenta as contas de usuarios e identificar a conta de novo usuario que sera excluida.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "2.1.1 - Teclado"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de reconhecimento da adequacao",
+        "Operabilidade",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "descricao": "Selecionar a acao de excluir associada a conta identificada, verificando se sua finalidade e claramente compreensivel antes da ativacao.",
+      "heuristicas_nielsen": [
+        "Prevencao de erros",
+        "Consistencia e padroes",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.4.4 - Finalidade do Link (em Contexto)",
+        "2.4.6 - Cabecalhos e Rotulos",
+        "2.1.1 - Teclado"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Protecao contra erros do usuario",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "descricao": "Confirmar a exclusao da conta e verificar a apresentacao de retorno claro sobre a conclusao da operacao.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Controle e liberdade do usuario",
+        "Prevencao de erros"
+      ],
+      "diretrizes_wcag": [
+        "4.1.3 - Mensagens de Status",
+        "2.1.1 - Teclado"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Protecao contra erros do usuario",
+        "Acessibilidade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O usuario adimin consegue identificar a conta de novo usuario, compreender e acionar a exclusao com possibilidade de confirmacao, e recebe um retorno claro e acessivel de que a conta foi excluida."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Anexar currículo durante candidatura a vaga",
+  "estoria_usuario": "Como candidato, desejo anexar meu currículo durante uma candidatura a uma vaga, para fornecer minhas informações profissionais à empresa.",
+  "pre_condicoes": "Candidato em processo de candidatura a uma vaga, com um arquivo de currículo disponível para anexação.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar a funcionalidade destinada a anexar o currículo durante a candidatura.",
+      "verificacao_usabilidade": "A funcionalidade de anexar currículo deve estar identificável na candidatura por um rótulo ou indicação que permita ao candidato reconhecer sua finalidade de fornecer informações profissionais à empresa, sem depender de explicação externa.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Selecionar o arquivo de currículo disponível para anexação.",
+      "verificacao_usabilidade": "Durante a seleção, a interface deve apresentar orientações ou restrições visíveis sobre os arquivos aceitos antes da conclusão da anexação, de modo a reduzir a escolha de um arquivo inadequado.",
+      "heuristicas_nielsen": [
+        "Prevencao de erros"
+      ],
+      "criterios_iso25010": [
+        "Protecao contra erros do usuario"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Confirmar a anexação do currículo para a candidatura.",
+      "verificacao_usabilidade": "Após a confirmação, a interface deve informar que o currículo foi anexado e exibir uma indicação localizável do arquivo associado à candidatura, permitindo ao candidato compreender que suas informações profissionais serão disponibilizadas à empresa.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "A funcionalidade de anexação é reconhecível no fluxo de candidatura, orienta ou restringe previamente a seleção de arquivos inadequados e, após a confirmação, comunica de forma visível que o currículo está associado à candidatura para fornecer as informações profissionais à empresa."
+}

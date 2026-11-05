@@ -1,0 +1,100 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta com e-mail e senha para consulta de informações pessoais",
+  "estoria_usuario": "Como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "O usuário possui uma conta com e-mail e senha e tem acesso à interface de autenticação.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar a interface disponibilizada para autenticação na conta.",
+      "verificacao_usabilidade": "Verificar se a interface apresenta de forma clara a finalidade de acessar a conta e permite ao usuário reconhecer os campos e o controle necessários para iniciar a autenticação.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao",
+        "Design estetico e minimalista"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de reconhecimento da adequacao",
+        "Capacidade de aprendizagem",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Informar o e-mail no campo destinado à identificação do usuário.",
+      "verificacao_usabilidade": "Verificar se o campo possui rótulo ou instrução clara sobre o e-mail esperado, mantém a identificação perceptível durante o preenchimento e pode ser acessado e operado por teclado.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Informar a senha no campo destinado à senha da conta.",
+      "verificacao_usabilidade": "Verificar se o campo é claramente identificado como senha, fornece orientação compreensível sobre a informação solicitada e preserva a legibilidade de seus rótulos e instruções.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "1.4.3 - Contraste Minimo",
+        "1.4.4 - Redimensionar Texto",
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Acionar o controle disponibilizado para enviar as credenciais e prosseguir com o acesso.",
+      "verificacao_usabilidade": "Verificar se o controle possui identificação clara, pode ser acionado por teclado e apresenta feedback perceptível e compreensível sobre o processamento ou a conclusão da solicitação.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.4.6 - Cabecalhos e Rotulos",
+        "4.1.3 - Mensagens de Status"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "ordem": 5,
+      "acao": "Consultar as informações pessoais apresentadas após o acesso à conta.",
+      "verificacao_usabilidade": "Verificar se a interface comunica de maneira clara que o usuário está em sua área de conta e apresenta as informações pessoais com organização visual, textos legíveis e estrutura compreensível.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Design estetico e minimalista"
+      ],
+      "diretrizes_wcag": [
+        "1.4.3 - Contraste Minimo",
+        "1.4.4 - Redimensionar Texto",
+        "2.4.6 - Cabecalhos e Rotulos"
+      ],
+      "criterios_iso25010": [
+        "Capacidade de reconhecimento da adequacao",
+        "Estetica da interface",
+        "Acessibilidade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O fluxo de acesso permite que o usuário identifique os campos de e-mail e senha, informe as credenciais, acione o controle de acesso e compreenda o feedback apresentado. Após o acesso, as informações pessoais são apresentadas de forma clara, organizada, legível e acessível."
+}

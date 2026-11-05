@@ -1,0 +1,22 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Visualização das atividades da equipe no painel",
+  "estoria_usuario": "Como gerente, quero um painel que mostre tudo o que a equipe está fazendo, para que eu tenha visibilidade.",
+  "pre_condicoes": "O gerente possui acesso ao painel e há atividades da equipe disponíveis para apresentação.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar o painel de atividades da equipe.",
+      "verificacao_usabilidade": "O painel apresenta as atividades da equipe de forma identificável, permitindo ao gerente reconhecer as informações relacionadas ao trabalho em andamento sem depender de informações externas.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorização"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequação",
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que o painel apresenta as atividades da equipe de forma identificável, permitindo reconhecer as informações relacionadas ao trabalho em andamento sem depender de informações externas."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acompanhar o andamento de um pedido",
+  "estoria_usuario": "Como cliente, desejo acompanhar o andamento de um pedido, para saber em que etapa está a entrega e me planejar para recebê-lo.",
+  "pre_condicoes": "Usuário no perfil de cliente com pelo menos um pedido em andamento, cuja entrega possua informações de status disponíveis para consulta.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar a funcionalidade destinada ao acompanhamento de pedidos.",
+      "verificacao_usabilidade": "A finalidade da funcionalidade deve ser identificável como um meio para consultar o andamento de um pedido, por meio de rótulo, indicação ou contexto compreensível sem orientação externa.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Selecionar o pedido que deseja acompanhar.",
+      "verificacao_usabilidade": "As informações disponíveis para identificar o pedido devem permitir reconhecê-lo sem exigir que o usuário memorize dados de etapas anteriores ou recorra a fontes externas.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Consultar as informações de andamento apresentadas para o pedido selecionado.",
+      "verificacao_usabilidade": "A etapa atual da entrega e as informações necessárias para o planejamento do recebimento devem estar localizáveis e ser compreensíveis, usando termos familiares e uma apresentação que destaque as informações relevantes sem elementos que concorram com a consulta.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Correspondencia entre o sistema e o mundo real",
+        "Design estetico e minimalista"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "A funcionalidade de acompanhamento é identificável, o pedido pode ser reconhecido para consulta e o cliente consegue localizar e compreender a etapa atual da entrega e as informações relevantes para planejar seu recebimento."
+}

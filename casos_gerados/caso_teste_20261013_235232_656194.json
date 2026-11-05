@@ -1,0 +1,121 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta com e-mail e senha",
+  "estoria_usuario": "Como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "Usuário na interface que disponibiliza o acesso à conta e com e-mail e senha válidos.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar a opção disponibilizada para acessar a conta.",
+      "verificacao_usabilidade": "Verificar se a opção de acesso à conta é identificada por texto ou indicação compreensível, permitindo reconhecer sua finalidade sem depender de memorização ou orientação externa.",
+      "heuristicas_nielsen": [
+        "Correspondencia entre o sistema e o mundo real",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.4.4 - Finalidade do Link (em Contexto)"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Acionar a opção disponibilizada para acessar a conta.",
+      "verificacao_usabilidade": "Verificar se o controle pode ser operado de forma clara e se a interface apresenta campos de e-mail e senha com rótulos que informam adequadamente os dados esperados.",
+      "heuristicas_nielsen": [
+        "Consistencia e padroes",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "2.4.6 - Cabecalhos e Rotulos",
+        "3.3.2 - Rotulos ou Instrucoes",
+        "4.1.2 - Nome, Funcao, Valor"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Informar o e-mail no campo correspondente.",
+      "verificacao_usabilidade": "Verificar se o campo possui identificação clara, instruções compreensíveis quando necessárias e indicação visual perceptível para seu foco e seus limites.",
+      "heuristicas_nielsen": [
+        "Prevencao de erros",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "1.3.1 - Informacoes e Relacoes",
+        "1.3.5 - Identificar a Finalidade de Entrada",
+        "2.4.7 - Foco Visivel",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Protecao contra erros do usuario",
+        "Autodescritividade",
+        "Inclusividade"
+      ]
+    },
+    {
+      "ordem": 4,
+      "acao": "Informar a senha no campo correspondente.",
+      "verificacao_usabilidade": "Verificar se o campo de senha é claramente identificado, se seu estado de foco é perceptível e se sua utilização não provoca mudança de contexto inesperada durante o preenchimento.",
+      "heuristicas_nielsen": [
+        "Prevencao de erros",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "1.3.1 - Informacoes e Relacoes",
+        "2.4.7 - Foco Visivel",
+        "3.2.2 - Ao Receber Entrada",
+        "3.3.2 - Rotulos ou Instrucoes"
+      ],
+      "criterios_iso25010": [
+        "Protecao contra erros do usuario",
+        "Operabilidade",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 5,
+      "acao": "Acionar o controle disponibilizado para enviar as credenciais e prosseguir com o acesso.",
+      "verificacao_usabilidade": "Verificar se o controle de prosseguimento possui finalidade compreensível, pode ser operado por teclado e fornece feedback perceptível e compreensível sobre o processamento ou o resultado da tentativa de acesso.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Consistencia e padroes"
+      ],
+      "diretrizes_wcag": [
+        "2.1.1 - Teclado",
+        "2.4.7 - Foco Visivel",
+        "4.1.2 - Nome, Funcao, Valor",
+        "4.1.3 - Mensagens de Status"
+      ],
+      "criterios_iso25010": [
+        "Operabilidade",
+        "Inclusividade"
+      ]
+    },
+    {
+      "ordem": 6,
+      "acao": "Observar a interface apresentada após o acesso à conta.",
+      "verificacao_usabilidade": "Verificar se a interface comunica de forma perceptível e compreensível que o usuário está em sua área de conta e se as informações pessoais podem ser identificadas sem elementos irrelevantes que dificultem a compreensão.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Design estetico e minimalista",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "diretrizes_wcag": [
+        "1.3.1 - Informacoes e Relacoes",
+        "1.4.3 - Contraste Minimo",
+        "4.1.3 - Mensagens de Status"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O fluxo de acesso à conta apresenta opções, campos e controles claramente identificados, permite o preenchimento e acionamento de forma operável e acessível, fornece feedback compreensível sobre a tentativa de acesso e comunica de modo perceptível a disponibilização das informações pessoais após o acesso."
+}

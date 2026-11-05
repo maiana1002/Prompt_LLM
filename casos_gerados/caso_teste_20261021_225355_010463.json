@@ -1,0 +1,45 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Acesso à conta para consulta de informações pessoais",
+  "estoria_usuario": "como usuário, desejo acessar minha conta utilizando e-mail e senha, para consultar minhas informações pessoais.",
+  "pre_condicoes": "Usuário com conta cadastrada, credenciais válidas de e-mail e senha e informações pessoais associadas à conta; usuário não autenticado e com acesso ao ponto de entrada para autenticação.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar a interface de autenticação da conta.",
+      "verificacao_usabilidade": "Os elementos destinados à autenticação devem informar, no próprio ponto de interação, a finalidade de acessar a conta e quais dados o usuário deve fornecer para prosseguir.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Preencher o e-mail e a senha válidos nos campos de autenticação.",
+      "verificacao_usabilidade": "Os campos necessários para informar e-mail e senha devem permanecer identificáveis e disponíveis durante o preenchimento, permitindo ao usuário reconhecer os dados solicitados sem depender de recordação de instruções apresentadas anteriormente.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 3,
+      "acao": "Acionar a opção para acessar a conta.",
+      "verificacao_usabilidade": "Após o acionamento, a interface deve comunicar o estado da solicitação de acesso e, quando concluída, apresentar uma indicação compreensível de que o usuário está autenticado.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": []
+    },
+    {
+      "ordem": 4,
+      "acao": "Consultar as informações pessoais disponibilizadas após o acesso à conta.",
+      "verificacao_usabilidade": "As informações pessoais apresentadas devem conter identificação ou contexto que permita ao usuário compreender seu significado e reconhecê-las como dados associados à sua conta.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "O usuário consegue identificar os dados necessários para autenticação, preencher as credenciais, compreender o estado do acesso e interpretar as informações pessoais apresentadas após a autenticação."
+}

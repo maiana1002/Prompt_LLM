@@ -1,0 +1,21 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Manutenção dos itens do carrinho após retorno posterior",
+  "estoria_usuario": "Como consumidor que está navegando pelo site durante meu intervalo de almoço, quero que meu carrinho mantenha os itens quando eu voltar à noite, para que eu não precise procurar tudo de novo.",
+  "pre_condicoes": "O consumidor possui itens identificáveis adicionados ao carrinho durante a navegação no intervalo de almoço. O retorno ao site ocorre à noite.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Acessar o carrinho ao retornar ao site à noite.",
+      "verificacao_usabilidade": "Os itens adicionados anteriormente são apresentados no carrinho de forma identificável, permitindo ao consumidor reconhecer que foram mantidos.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema",
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "Espera-se observar que os itens adicionados anteriormente são apresentados no carrinho de forma identificável, permitindo reconhecer que foram mantidos."
+}

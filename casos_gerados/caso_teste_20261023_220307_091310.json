@@ -1,0 +1,42 @@
+{
+  "id": "CT-USAB-001",
+  "titulo": "Anexar currículo durante candidatura a vaga",
+  "estoria_usuario": "Como candidato, desejo anexar meu currículo durante uma candidatura a uma vaga, para fornecer minhas informações profissionais à empresa.",
+  "pre_condicoes": "Usuário no perfil de candidato, em uma candidatura a uma vaga que disponibilize a funcionalidade de anexar currículo, com um arquivo de currículo disponível para seleção.",
+  "passos": [
+    {
+      "ordem": 1,
+      "acao": "Localizar e acionar a funcionalidade destinada a anexar o currículo na candidatura.",
+      "verificacao_usabilidade": "A finalidade da funcionalidade é identificável como o meio para fornecer o currículo à empresa, por meio de rótulo ou indicação visível e compreensível no contexto da candidatura.",
+      "heuristicas_nielsen": [
+        "Reconhecimento em vez de memorizacao"
+      ],
+      "criterios_iso25010": [
+        "Reconhecimento da adequacao",
+        "Autodescritividade"
+      ]
+    },
+    {
+      "ordem": 2,
+      "acao": "Selecionar o arquivo de currículo disponível para anexação.",
+      "verificacao_usabilidade": "As orientações apresentadas durante a seleção permitem compreender como escolher e anexar o arquivo, sem exigir conhecimento externo sobre o procedimento.",
+      "heuristicas_nielsen": [],
+      "criterios_iso25010": [
+        "Capacidade de aprendizagem",
+        "Assistencia ao usuario"
+      ]
+    },
+    {
+      "ordem": 3,
+      "acao": "Confirmar a anexação do currículo para prosseguir com a candidatura.",
+      "verificacao_usabilidade": "Após a confirmação, a interface informa em tempo razoável que o currículo está associado à candidatura e apresenta essa informação de modo que o candidato compreenda que suas informações profissionais serão disponibilizadas à empresa.",
+      "heuristicas_nielsen": [
+        "Visibilidade do status do sistema"
+      ],
+      "criterios_iso25010": [
+        "Autodescritividade"
+      ]
+    }
+  ],
+  "resultado_esperado": "A funcionalidade de anexar currículo é identificável e compreensível no contexto da candidatura; o candidato recebe orientação suficiente para selecionar o arquivo e feedback compreensível de que o currículo foi associado à candidatura para fornecer suas informações profissionais à empresa."
+}
