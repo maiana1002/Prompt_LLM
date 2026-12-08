@@ -1,0 +1,254 @@
+CASOS DE TESTE DE USABILIDADE — TESTE DE SENSIBILIDADE
+====================================================
+
+Este arquivo reúne os 4 casos de teste de sensibilidade fornecidos,
+organizados para facilitar a consulta no GitHub (https://github.com/solid/user-stories/issues)
+
+
+
+ÍNDICE
+------
+S-01 — Proteção de decisões sobre dados de usuário menor de idade (2 passos)
+S-02 — Definição de preferências sobre dados por usuário sem conhecimentos avançados em informática (3 passos)
+S-03 — Uso do Solid por usuário daltônico (3 passos)
+S-04 — Uso de ferramentas e métodos do Solid em recursos locais e de nuvem não Solid (5 passos)
+
+NOTAS SOBRE OS IDENTIFICADORES ORIGINAIS
+----------------------------------------
+- S-01, S-03 e S-04 trazem o identificador original CT-USAB-001.
+- S-02 não apresenta identificador original no material fornecido.
+- Todos os casos são diferenciados neste arquivo por S-01 a S-04.
+- As expressões "Nenhum critério associado." foram mantidas quando
+  apresentadas no material original.
+
+======================================================================
+S-01 | PROTEÇÃO DE DECISÕES SOBRE DADOS DE USUÁRIO MENOR DE IDADE
+======================================================================
+Identificador original: CT-USAB-001
+Número de passos: 2
+
+TÍTULO
+Proteção de decisões sobre dados de usuário menor de idade
+
+ESTÓRIA DE USUÁRIO
+Como usuário do Solid que é menor de idade, quero ser protegido das decisões dos meus pais ou responsáveis ​​sobre meus dados até que eu atinja a maioridade, para que eu possa ter autonomia ao longo da minha vida e proteger meu futuro.
+
+PRÉ-CONDIÇÕES
+O usuário é menor de idade, utiliza o Solid e possui dados sobre os quais pais ou responsáveis podem tomar decisões.
+
+PASSOS DO TESTE
+
+Passo 1
+Ação: Acessar as informações sobre decisões de pais ou responsáveis relativas aos próprios dados.
+
+Verificação de usabilidade: As informações sobre as decisões relativas aos dados do usuário menor de idade apresentam o período de proteção aplicável em linguagem sem termos jurídicos ou técnicos não explicados.
+
+Heurísticas de Nielsen:
+- Correspondencia entre o sistema e o mundo real
+
+Critérios ISO/IEC 25010:
+- Autodescritividade
+
+Passo 2
+Ação: Consultar a proteção aplicada às decisões de pais ou responsáveis sobre os próprios dados.
+
+Verificação de usabilidade: A proteção aplicável aos dados do usuário é apresentada de forma identificável em relação à condição de menor de idade, sem exigir a memorização de regras externas.
+
+Heurísticas de Nielsen:
+- Reconhecimento em vez de memorizacao
+
+Critérios ISO/IEC 25010:
+- Inclusividade
+
+RESULTADO ESPERADO
+Espera-se observar que, ao consultar a proteção das decisões de pais ou responsáveis sobre os próprios dados, as informações indiquem o período de proteção em linguagem sem termos jurídicos ou técnicos não explicados; a proteção dos dados seja apresentada em relação à condição de menor de idade sem exigir a lembrança de regras externas.
+
+
+======================================================================
+S-02 | DEFINIÇÃO DE PREFERÊNCIAS SOBRE DADOS POR USUÁRIO SEM
+       CONHECIMENTOS AVANÇADOS EM INFORMÁTICA
+======================================================================
+Identificador original: Não informado no material enviado.
+Número de passos: 3
+
+TÍTULO
+Definição de preferências sobre dados por usuário sem conhecimentos avançados em informática
+
+ESTÓRIA DE USUÁRIO
+Como usuário do Solid que não possui conhecimentos avançados em informática, desejo que minhas preferências em relação aos dados sejam respeitadas, para que meus desejos não sejam comprometidos pelo meu conhecimento.
+
+PRÉ-CONDIÇÕES
+O usuário utiliza o Solid, não possui conhecimentos avançados em informática e tem preferências em relação aos seus dados para informar.
+
+PASSOS DO TESTE
+
+Passo 1
+Ação: Acessar a funcionalidade de preferências em relação aos dados.
+
+Verificação de usabilidade: A opção de preferências em relação aos dados é apresentada com identificação relacionada à finalidade de definir essas preferências.
+
+Heurísticas de Nielsen:
+- Reconhecimento em vez de memorizacao
+
+Critérios ISO/IEC 25010:
+- Reconhecimento da adequacao
+
+Passo 2
+Ação: Informar as preferências em relação aos dados.
+
+Verificação de usabilidade: As orientações disponíveis durante o fornecimento das preferências descrevem o procedimento necessário para concluir essa interação.
+
+Heurísticas de Nielsen:
+- Ajuda e documentacao
+
+Critérios ISO/IEC 25010:
+- Capacidade de aprendizagem
+- Assistencia ao usuario
+
+Passo 3
+Ação: Confirmar o registro das preferências informadas.
+
+Verificação de usabilidade: O registro das preferências é comunicado pela interface em resposta à confirmação, sem exigir ação adicional do usuário.
+
+Heurísticas de Nielsen:
+- Visibilidade do status do sistema
+
+Critérios ISO/IEC 25010:
+- Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao registrar suas preferências em relação aos dados, a funcionalidade é identificada por uma apresentação vinculada à definição de preferências; as orientações disponíveis informam o procedimento para finalizar o fornecimento das preferências; a confirmação comunica o registro das preferências sem necessidade de outra ação do usuário.
+
+
+======================================================================
+S-03 | USO DO SOLID POR USUÁRIO DALTÔNICO
+======================================================================
+Identificador original: CT-USAB-001
+Número de passos: 3
+
+TÍTULO
+Uso do Solid por usuário daltônico
+
+ESTÓRIA DE USUÁRIO
+Como usuário daltônico do Solid, quero usar o Solid normalmente ou seja ter uma interface monocromática com uma cor de destaque se necessário ,para que eu possa usar as mesmas ferramentas que outros usuários do Solid.
+
+PRÉ-CONDIÇÕES
+O testador é um usuário daltônico, possui acesso ao Solid, tem uma ferramenta que deseja utilizar e dispõe de uma referência identificável das ferramentas disponibilizadas aos demais usuários do Solid.
+
+PASSOS DO TESTE
+
+Passo 1
+Ação: Acessar o Solid.
+
+Verificação de usabilidade: A apresentação visual inicial prioriza tons monocromáticos, e eventuais destaques por cor possuem outra diferenciação visual.
+
+Heurísticas de Nielsen:
+- Nenhum critério associado.
+
+Critérios ISO/IEC 25010:
+- Inclusividade
+
+Passo 2
+Ação: Acionar uma ferramenta disponível.
+
+Verificação de usabilidade: A ferramenta acionada consta entre as ferramentas da referência disponível aos demais usuários e é distinguível sem depender exclusivamente da cor.
+
+Heurísticas de Nielsen:
+- Nenhum critério associado.
+
+Critérios ISO/IEC 25010:
+- Inclusividade
+
+Passo 3
+Ação: Selecionar a ferramenta acionada para uso.
+
+Verificação de usabilidade: A disponibilização da ferramenta selecionada é comunicada na interface em resposta à seleção.
+
+Heurísticas de Nielsen:
+- Visibilidade do status do sistema
+
+Critérios ISO/IEC 25010:
+- Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao usar o Solid normalmente, a apresentação inicial privilegia tons monocromáticos e os destaques por cor contam com outra diferenciação visual; a ferramenta acionada também integra a referência de ferramentas dos demais usuários e pode ser diferenciada por características além da cor; a interface informa a disponibilização da ferramenta após sua seleção.
+
+
+======================================================================
+S-04 | USO DE FERRAMENTAS E MÉTODOS DO SOLID EM RECURSOS LOCAIS E
+       DE NUVEM NÃO SOLID
+======================================================================
+Identificador original: CT-USAB-001
+Número de passos: 5
+
+TÍTULO
+Uso de ferramentas e métodos do Solid em recursos locais e de nuvem não Solid
+
+ESTÓRIA DE USUÁRIO
+Como usuário, quero poder usar as mesmas ferramentas e métodos do Solid, para meus recursos de sistema de arquivos local e recursos de nuvem que não são do Solid assim como uso para um Pod independentemente de ter um servidor Solid local instalado.
+
+PRÉ-CONDIÇÕES
+O usuário tem acesso ao ambiente em que as ferramentas e métodos do Solid podem ser acessados, não possui um servidor Solid local instalado e dispõe de referências identificáveis de um recurso de sistema de arquivos local, de um recurso de nuvem que não é do Solid e de um recurso em Pod para comparação.
+
+PASSOS DO TESTE
+
+Passo 1
+Ação: Acessar as ferramentas e métodos do Solid.
+
+Verificação de usabilidade: A opção para acessar as ferramentas e métodos do Solid é apresentada com rótulo ou informação que indica sua finalidade sem exigir explicação externa.
+
+Heurísticas de Nielsen:
+- Reconhecimento em vez de memorizacao
+
+Critérios ISO/IEC 25010:
+- Reconhecimento da adequacao
+- Autodescritividade
+
+Passo 2
+Ação: Selecionar a referência do recurso de sistema de arquivos local.
+
+Verificação de usabilidade: As ferramentas ou métodos disponibilizados para o recurso local mantêm as mesmas denominações das opções correspondentes na referência do Pod.
+
+Heurísticas de Nielsen:
+- Consistencia e padroes
+
+Critérios ISO/IEC 25010:
+- Operabilidade
+
+Passo 3
+Ação: Acionar uma ferramenta ou método disponível para o recurso local e para o Pod.
+
+Verificação de usabilidade: A conclusão da operação sobre o recurso local é comunicada pela interface em resposta ao acionamento, sem exigir ação adicional do usuário.
+
+Heurísticas de Nielsen:
+- Visibilidade do status do sistema
+
+Critérios ISO/IEC 25010:
+- Nenhum critério associado.
+
+Passo 4
+Ação: Selecionar a referência do recurso de nuvem que não é do Solid.
+
+Verificação de usabilidade: As ferramentas ou métodos disponibilizados para o recurso de nuvem mantêm as mesmas denominações das opções correspondentes na referência do Pod.
+
+Heurísticas de Nielsen:
+- Consistencia e padroes
+
+Critérios ISO/IEC 25010:
+- Operabilidade
+
+Passo 5
+Ação: Acionar uma ferramenta ou método disponível para o recurso de nuvem e para o Pod.
+
+Verificação de usabilidade: A conclusão da operação sobre o recurso de nuvem é comunicada pela interface em resposta ao acionamento, sem exigir ação adicional do usuário.
+
+Heurísticas de Nielsen:
+- Visibilidade do status do sistema
+
+Critérios ISO/IEC 25010:
+- Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao usar as ferramentas e métodos do Solid, a opção de acesso apresente informação que indique sua finalidade sem explicação externa; para o recurso local, as opções disponíveis mantenham as mesmas denominações das opções correspondentes no Pod; a conclusão da operação sobre o recurso local seja comunicada após o acionamento sem outra ação do usuário; para o recurso de nuvem, as opções disponíveis mantenham as mesmas denominações das opções correspondentes no Pod; a conclusão da operação sobre o recurso de nuvem seja comunicada após o acionamento sem outra ação do usuário.
+
+

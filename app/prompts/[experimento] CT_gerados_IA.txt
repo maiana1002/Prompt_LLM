@@ -1,0 +1,550 @@
+CASOS DE TESTE DE USABILIDADE — EXPERIMENTO DE COMPARAÇÃO
+========================================================================
+Conjunto: 10 estórias de usuário de um repositório externo, utilizadas na comparação
+          entre os casos gerados pela solução e os casos de teste do repositório.
+Origem das estórias: https://github.com/maluwjj023/testesUX
+
+
+
+TOTAL: 10 casos; 35 passos.
+
+========================================================================
+E-01 — Cadastro de vendedor no Mercado Livre
+========================================================================
+Identificador original: CT-USAB-001
+
+ESTÓRIA DE USUÁRIO
+Como vendedor, quero fazer cadastro no mercado livre, para vender produtos.
+
+PRÉ-CONDIÇÕES
+O usuário é vendedor, tem acesso ao Mercado Livre, ainda não possui cadastro e dispõe das informações
+exigidas para realizá-lo.
+
+PASSOS DO TESTE (3)
+
+  PASSO 1
+  Ação: Acessar a funcionalidade de cadastro no Mercado Livre.
+  Verificação de usabilidade: A opção de cadastro é apresentada com rótulo ou ícone que indica sua
+    finalidade, sem exigir memorização prévia.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Informar os dados exigidos para o cadastro.
+  Verificação de usabilidade: As informações solicitadas para o cadastro são identificadas por rótulos
+    que indicam o dado a informar, sem consulta externa.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Autodescritividade
+
+  PASSO 3
+  Ação: Concluir o cadastro com as informações fornecidas.
+  Verificação de usabilidade: A conclusão do cadastro é comunicada na interface em resposta à ação, sem
+    exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao fazer cadastro no mercado livre, a opção de cadastro apresenta indicação de
+sua finalidade sem exigir memorização prévia; as informações solicitadas indicam o dado que deve ser
+fornecido sem consulta externa; a finalização do cadastro é comunicada pela interface em resposta à
+conclusão, sem ação adicional do usuário.
+
+========================================================================
+E-02 — Acessar notícias do dia no site do jornal online
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+
+ESTÓRIA DE USUÁRIO
+Como usuário, quero acessar o site do jornal online, para ver as noticias do dia.
+
+PRÉ-CONDIÇÕES
+O usuário tem acesso ao endereço do site do jornal online e ainda não está visualizando as notícias do
+dia.
+
+PASSOS DO TESTE (3)
+
+  PASSO 1
+  Ação: Acessar o site do jornal online.
+  Verificação de usabilidade: As informações apresentadas no acesso ao site usam termos relacionados a
+    notícias, sem códigos ou jargões técnicos.
+  Heurísticas de Nielsen:
+    - Correspondencia entre o sistema e o mundo real
+  Critérios ISO/IEC 25010:2023:
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Selecionar a opção para visualizar as notícias do dia.
+  Verificação de usabilidade: A opção para visualizar as notícias do dia é apresentada com texto ou
+    ícone que indica sua finalidade, sem exigir memorização prévia.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 3
+  Ação: Acionar a visualização das notícias do dia.
+  Verificação de usabilidade: As notícias do dia são exibidas na interface em resposta ao acionamento,
+    sem exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao acessar o site do jornal online, as informações usam vocabulário relacionado
+a notícias e não apresentam códigos ou jargões técnicos; ao selecionar a visualização das notícias do
+dia, a opção indica sua finalidade por texto ou ícone sem demandar memorização prévia; ao visualizar as
+notícias do dia, elas são mostradas na interface como resposta ao acionamento, sem outra ação do
+usuário.
+
+========================================================================
+E-03 — Cadastrar CEP para calcular o frete do produto
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+
+ESTÓRIA DE USUÁRIO
+Como usuário, quero cadastrar o meu CEP ao site, para calcular o frete do produto
+
+PRÉ-CONDIÇÕES
+O usuário tem acesso ao site e há um produto para o qual deseja calcular o frete. O usuário dispõe do
+seu CEP.
+
+PASSOS DO TESTE (3)
+
+  PASSO 1
+  Ação: Acessar a funcionalidade para calcular o frete do produto.
+  Verificação de usabilidade: A opção para calcular o frete é apresentada com rótulo textual ou ícone
+    relacionado à sua finalidade.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Informar o próprio CEP na funcionalidade acessada.
+  Verificação de usabilidade: A indicação para informar o CEP utiliza a denominação familiar ao usuário,
+    sem códigos ou termos técnicos.
+  Heurísticas de Nielsen:
+    - Correspondencia entre o sistema e o mundo real
+  Critérios ISO/IEC 25010:2023:
+    - Autodescritividade
+
+  PASSO 3
+  Ação: Acionar o cálculo do frete.
+  Verificação de usabilidade: O resultado do cálculo do frete é comunicado pela interface em resposta ao
+    acionamento, sem exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao cadastrar o CEP para calcular o frete do produto, a alternativa de cálculo de
+frete tenha identificação relacionada à sua finalidade; a solicitação do CEP empregue denominação
+conhecida pelo usuário, sem terminologia técnica; o resultado do frete seja exibido após acionar o
+cálculo, sem outra interação.
+
+========================================================================
+E-04 — Filtrar sapatos por tamanho no site da Adidas
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+
+ESTÓRIA DE USUÁRIO
+Como usuário, quero entrar no site da Adidas e filtrar os sapatos por tamanho, para visualizar apenas o
+que me interessa.
+
+PRÉ-CONDIÇÕES
+O usuário tem acesso ao site da Adidas e existe uma referência identificável de sapatos disponíveis
+antes da aplicação do filtro.
+
+PASSOS DO TESTE (4)
+
+  PASSO 1
+  Ação: Acessar a área de sapatos no site da Adidas.
+  Verificação de usabilidade: A opção para acessar sapatos é apresentada com identificação textual ou
+    visual relacionada aos produtos.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Acionar a opção de filtro por tamanho.
+  Verificação de usabilidade: A opção de tamanho é identificada como critério de filtragem sem exigir
+    que o usuário memorize onde encontrá-la.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 3
+  Ação: Selecionar o tamanho desejado.
+  Verificação de usabilidade: As opções de tamanho usam denominações familiares para indicar os tamanhos
+    disponíveis.
+  Heurísticas de Nielsen:
+    - Correspondencia entre o sistema e o mundo real
+  Critérios ISO/IEC 25010:2023:
+    - Autodescritividade
+
+  PASSO 4
+  Ação: Aplicar o filtro de tamanho selecionado.
+  Verificação de usabilidade: A listagem de sapatos apresenta o resultado da filtragem em resposta à
+    aplicação do tamanho, sem exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao filtrar os sapatos por tamanho, o acesso aos sapatos seja indicado por
+elemento relacionado aos produtos; o critério de tamanho esteja disponível como filtro sem necessidade
+de memorização; os tamanhos disponíveis sejam nomeados por denominações familiares; a listagem seja
+atualizada após a aplicação do tamanho selecionado, sem ação adicional do usuário.
+
+========================================================================
+E-05 — Exclusão de usuários inativos há mais de 12 meses
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+
+ESTÓRIA DE USUÁRIO
+Como administrador, quero deletar usuários inativos a mais de 12 meses, para reduzir custos.
+
+PRÉ-CONDIÇÕES
+O usuário possui acesso ao sistema como administrador. Existem usuários cuja inatividade é superior a 12
+meses e que ainda não foram deletados.
+
+PASSOS DO TESTE (4)
+
+  PASSO 1
+  Ação: Acessar a funcionalidade de gerenciamento de usuários.
+  Verificação de usabilidade: A opção para gerenciar usuários é apresentada com uma identificação
+    relacionada à sua finalidade, sem exigir memorização prévia de caminhos ou comandos.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+
+  PASSO 2
+  Ação: Selecionar os usuários cuja inatividade indicada seja superior a 12 meses.
+  Verificação de usabilidade: As informações usadas para distinguir a inatividade superior a 12 meses
+    empregam termos relacionados à atividade do usuário, sem códigos internos.
+  Heurísticas de Nielsen:
+    - Correspondencia entre o sistema e o mundo real
+  Critérios ISO/IEC 25010:2023:
+    - Autodescritividade
+
+  PASSO 3
+  Ação: Acionar a exclusão dos usuários selecionados.
+  Verificação de usabilidade: A interface solicita confirmação da exclusão e apresenta os usuários
+    selecionados antes de removê-los.
+  Heurísticas de Nielsen:
+    - Prevencao de erros
+  Critérios ISO/IEC 25010:2023:
+    - Protecao contra erros do usuario
+
+  PASSO 4
+  Ação: Confirmar a exclusão dos usuários selecionados.
+  Verificação de usabilidade: A conclusão da exclusão é comunicada pela interface em resposta à
+    confirmação, sem exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao deletar usuários inativos a mais de 12 meses, a opção de gerenciamento de
+usuários tenha identificação relacionada à sua finalidade sem depender da memorização de caminhos ou
+comandos; as informações sobre a inatividade usem termos vinculados à atividade do usuário, sem códigos
+internos; a exclusão exija uma confirmação que apresente os usuários selecionados antes da remoção; a
+interface informe a conclusão da exclusão após a confirmação, sem necessidade de outra ação do usuário.
+
+========================================================================
+E-06 — Disparo de mensagens para usuários e funcionários
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+
+ESTÓRIA DE USUÁRIO
+Como Administrdor, quero disparar mensagens para todos os usuários e funcionários da empresa, para
+manter a comunicação entre todos.
+
+PRÉ-CONDIÇÕES
+O testador possui o perfil de Administrdor, tem acesso ao sistema e dispõe do conteúdo da mensagem a ser
+comunicada aos usuários e funcionários da empresa.
+
+PASSOS DO TESTE (5)
+
+  PASSO 1
+  Ação: Acessar a funcionalidade de disparo de mensagens.
+  Verificação de usabilidade: A opção de disparo de mensagens é apresentada com rótulo ou ícone que
+    indica sua finalidade, sem exigir memorização prévia.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Informar o conteúdo da mensagem.
+  Verificação de usabilidade: As informações exibidas para orientar o preenchimento da mensagem usam
+    termos familiares ao Administrdor, sem códigos ou jargões técnicos.
+  Heurísticas de Nielsen:
+    - Correspondencia entre o sistema e o mundo real
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+  PASSO 3
+  Ação: Selecionar todos os usuários e funcionários como destinatários.
+  Verificação de usabilidade: A opção de destinatários apresenta indicação de que abrange os usuários e
+    funcionários da empresa, sem exigir que o Administrdor memorize grupos previamente.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 4
+  Ação: Acionar o envio da mensagem para os destinatários selecionados.
+  Verificação de usabilidade: Antes do disparo, a interface apresenta uma solicitação de confirmação que
+    explicita o envio da mensagem ao conjunto selecionado.
+  Heurísticas de Nielsen:
+    - Prevencao de erros
+  Critérios ISO/IEC 25010:2023:
+    - Protecao contra erros do usuario
+
+  PASSO 5
+  Ação: Confirmar o disparo da mensagem.
+  Verificação de usabilidade: A conclusão do disparo é comunicada pela interface em resposta à
+    confirmação, sem exigir ação adicional do Administrdor.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao disparar mensagens para todos os usuários e funcionários da empresa, a
+funcionalidade de envio seja identificável por sua indicação visual; as orientações para inserir a
+mensagem empreguem vocabulário familiar; a seleção de destinatários informe que inclui usuários e
+funcionários sem depender de memória prévia; seja solicitada confirmação antes do envio ao conjunto
+escolhido; a interface comunique a conclusão do disparo após a confirmação, sem nova ação do
+Administrdor.
+
+========================================================================
+E-07 — Conceder acesso a usuários ao sistema de vendas
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+
+ESTÓRIA DE USUÁRIO
+Como administrador, quero dar acesso a usuários ao sistema de vendas do site, para apenas usuários
+selecionados terem permissão.
+
+PRÉ-CONDIÇÕES
+O testador atua como administrador, tem acesso ao sistema de vendas do site, dispõe de uma referência
+identificável dos usuários que devem receber permissão e esses usuários ainda não possuem o acesso a ser
+concedido.
+
+PASSOS DO TESTE (3)
+
+  PASSO 1
+  Ação: Acessar a funcionalidade para conceder acesso a usuários.
+  Verificação de usabilidade: A opção de conceder acesso a usuários é apresentada com rótulo textual ou
+    ícone que indica sua finalidade, sem exigir memorização prévia.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Selecionar os usuários que devem receber acesso.
+  Verificação de usabilidade: As informações apresentadas para identificar cada usuário permitem
+    distingui-lo dos demais sem depender de identificadores internos memorizados.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Autodescritividade
+
+  PASSO 3
+  Ação: Confirmar a concessão de acesso aos usuários selecionados.
+  Verificação de usabilidade: O resultado da concessão de acesso é comunicado pela interface em resposta
+    à confirmação, sem exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao conceder acesso a usuários ao sistema de vendas do site, a funcionalidade
+seja apresentada por uma opção cujo texto ou ícone expresse sua finalidade sem necessidade de lembrar
+informações; as informações dos usuários permitam diferenciá-los sem recorrer a identificadores internos
+memorizados; a interface informe a conclusão da concessão após a confirmação, sem uma nova ação do
+usuário.
+
+========================================================================
+E-08 — Cadastrar e-mail para receber ofertas de descontos
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+
+ESTÓRIA DE USUÁRIO
+Como usuário, quero poder cadastrar o meu email no site, para receber ofertas de descontos.
+
+PRÉ-CONDIÇÕES
+O usuário tem acesso ao site, possui um endereço de email para cadastrar e ainda não realizou esse
+cadastro.
+
+PASSOS DO TESTE (3)
+
+  PASSO 1
+  Ação: Acessar a funcionalidade de cadastro de email.
+  Verificação de usabilidade: A opção de cadastro de email é apresentada com texto ou ícone que indica
+    sua finalidade, sem exigir memorização prévia.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Informar o email para cadastro.
+  Verificação de usabilidade: A solicitação de informação para o cadastro indica que o email do usuário
+    deve ser fornecido, sem exigir consulta a instruções externas.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Autodescritividade
+
+  PASSO 3
+  Ação: Confirmar o cadastro do email.
+  Verificação de usabilidade: A interface comunica a conclusão do cadastro em resposta à confirmação,
+    sem exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao cadastrar o email no site, a funcionalidade de cadastro é apresentada com
+indicação de sua finalidade sem depender de memorização prévia; a informação solicitada explicita que o
+email do usuário deve ser fornecido sem consulta a instruções externas; a conclusão do cadastro é
+comunicada pela interface após a confirmação sem outra ação do usuário.
+
+========================================================================
+E-09 — Adicionar uma compra ao carrinho no site
+========================================================================
+Identificador original: [Não informado no arquivo enviado]
+Título: descritivo, acrescentado para facilitar a navegação.
+
+ESTÓRIA DE USUÁRIO
+[Texto fornecido anteriormente pela autora; ausente no arquivo dos casos:]
+Como usuário, quero poder adicionar uma compra ao meu carrinho no site, para poder visualizar o valor
+total dos produtos adicionados.
+
+PRÉ-CONDIÇÕES
+[Não constam pré-condições no arquivo enviado para este caso.]
+
+PASSOS DO TESTE (4)
+
+  PASSO 1
+  Ação: Acessar o site.
+  Verificação de usabilidade: A opção para acessar os produtos é apresentada com indicação de sua
+    finalidade, sem exigir memorização prévia.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Selecionar o produto desejado.
+  Verificação de usabilidade: A identificação do produto selecionado é exibida com informações que o
+    diferenciam de outros produtos, sem exigir memorização prévia.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+  PASSO 3
+  Ação: Acionar a opção para adicionar o produto ao carrinho.
+  Verificação de usabilidade: A opção de adicionar o produto ao carrinho é apresentada com texto ou
+    ícone que descreve sua finalidade.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 4
+  Ação: Acessar o carrinho.
+  Verificação de usabilidade: O valor total dos produtos adicionados é exibido no carrinho após seu
+    acesso.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao adicionar uma compra ao carrinho no site, a opção de acesso aos produtos
+indique sua finalidade sem depender de memorização prévia; a identificação do produto selecionado
+apresente informações que o diferenciem de outros produtos sem depender de memorização prévia; a opção
+de inclusão no carrinho tenha texto ou ícone que explicite sua finalidade; o valor total dos produtos
+adicionados seja apresentado no carrinho após seu acesso.
+
+========================================================================
+E-10 — Contato com o suporte usando email e senha
+========================================================================
+Identificador original: CT-USAB-001
+
+ESTÓRIA DE USUÁRIO
+Como visitante sem cadastro, quero entrar em contato com o suporte ao cliente enviando apenas o meu
+email e senha, para poder tirar uma dúvida ou fazer reclamação.
+
+PRÉ-CONDIÇÕES
+O usuário é visitante sem cadastro, tem acesso ao sistema e dispõe de um email e uma senha para informar
+no contato com o suporte.
+
+PASSOS DO TESTE (3)
+
+  PASSO 1
+  Ação: Acessar a funcionalidade de contato com o suporte ao cliente.
+  Verificação de usabilidade: A opção de contato com o suporte é apresentada com texto ou ícone que
+    indica sua finalidade.
+  Heurísticas de Nielsen:
+    - Reconhecimento em vez de memorizacao
+  Critérios ISO/IEC 25010:2023:
+    - Reconhecimento da adequacao
+    - Autodescritividade
+
+  PASSO 2
+  Ação: Informar o email e a senha para o contato.
+  Verificação de usabilidade: A área de entrada apresenta somente as solicitações de email e senha, sem
+    outros elementos de entrada que concorram com a tarefa.
+  Heurísticas de Nielsen:
+    - Design estetico e minimalista
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+  PASSO 3
+  Ação: Acionar o envio da solicitação de contato ao suporte.
+  Verificação de usabilidade: A interface comunica o envio da solicitação em resposta ao acionamento,
+    sem exigir ação adicional do usuário.
+  Heurísticas de Nielsen:
+    - Visibilidade do status do sistema
+  Critérios ISO/IEC 25010:2023:
+    - Nenhum critério associado.
+
+RESULTADO ESPERADO
+Espera-se observar que, ao enviar uma solicitação de contato ao suporte, a funcionalidade de contato
+seja indicada por texto ou ícone relacionado ao seu propósito; a entrada de dados se restrinja ao email
+e à senha, sem campos concorrentes; a interface informe que a solicitação foi enviada em resposta ao
+acionamento, sem outra ação do usuário.
+
