@@ -1,6 +1,6 @@
 # Sistema de Geração de Casos de Teste de Usabilidade
 
-Aplicação desenvolvida como parte do Trabalho de Conclusão de Curso (TCC), com o objetivo de gerar casos de teste de usabilidade a partir de estórias de usuário, utilizando Grandes Modelos de Linguagem (LLMs).
+Com o objetivo de gerar casos de teste de usabilidade a partir de estórias de usuário, utilizando Grandes Modelos de Linguagem (LLMs).
 
 A aplicação utiliza a API da OpenAI (GPT 5.6 Terra), combinando as técnicas de engenharia de prompt CoT (Chain of Thought) e PICCO, além de critérios de usabilidade fundamentados nas heurísticas de Nielsen e na norma ISO/IEC 25010:2023.
 
