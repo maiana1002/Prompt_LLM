@@ -53,3 +53,21 @@ Após iniciar o servidor, acesse a interface web pelo navegador, utilizando o en
 ## ➡ PROMPT
 - O caminho para o prompt completo está em: App > Prompts > caso_teste_prompt.py
 - O caminho para as estórias usadas durante a etapa experimental está em: App > Prompts > estorias_experimento
+
+
+## embeddings/
+
+Avaliação semântica entre os casos manuais e os casos gerados pela IA.
+
+| Caminho | Descrição |
+|---|---|
+| `dados/Base_Embeddings_Casos_Teste.xlsx` | Planilha de entrada da avaliação, com as abas RESUMO, PASSOS e USABILIDADE. 
+| `resultados/caso_a_caso/matriz_casos.csv` | Matriz 10×10 de similaridades entre casos manuais e casos gerados. |
+| `resultados/caso_a_caso/resultado_caso_a_caso.xlsx` | Resultado da identificação (10 de 10) e das similaridades usadas na monografia. |
+| `resultados/caso_a_caso/avaliacao_mesma_acao.xlsx` | Casos lado a lado com a classificação da ação principal (Sim, Parcialmente ou Não) e as observações. |
+| `resultados/matrizes/` | Matrizes de similaridade par a par da abordagem anterior. |
+| `resultados/Resultados_Embeddings.xlsx` | Comparações par a par da abordagem anterior. |
+| `resultados/Validacao_Cega.xlsx` | Pares para classificação às cegas, da abordagem anterior. |
+| `scripts/dados.py` | Lê e valida a planilha de entrada e organiza os casos por estória. |
+| `scripts/caso_a_caso.py` | Script principal da avaliação da monografia: gera a matriz, a identificação e a planilha de classificação. |
+| `scripts/similaridade.py` | Gera as matrizes par a par da abordagem anterior. |
